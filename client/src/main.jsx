@@ -30,6 +30,7 @@ const router = createBrowserRouter([
       { path: '/cart', element: <Cart /> },
       { path: '/wishlist', element: <WishList /> },
       { path: '/shoes/men', element: <Men /> },
+      { path: '/about', element: <About /> },
       { path: '/shoes/women', element: <Women /> },
       { path: '/shoes/kids', element: <Kids /> },
       { path: '/product-details/:id', element: <ProductDetails /> },
